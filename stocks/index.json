@@ -1,0 +1,15 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-12T06:07:55.036Z",
+ "tickers": [
+  "OTLK",
+  "IONQ",
+  "RGTI"
+ ],
+ "default": "OTLK",
+ "benchmarks": {
+  "OTLK": "XBI",
+  "IONQ": "QQQ",
+  "RGTI": "QQQ"
+ }
+}
